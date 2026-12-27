@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "revision": 4,
+  "id": "four-base-war",
+  "name": "Four Base War Siege",
+  "layoutSeed": 20260913,
+  "terrain": "flat",
+  "bounds": {
+    "halfSize": 220,
+    "maxY": 32
+  },
+  "layout": {
+    "radius": 160,
+    "theme": "stone",
+    "roads": true,
+    "center": true,
+    "cover": true,
+    "starterStorage": "double",
+    "frontGate": "oak-fence-gate"
+  },
+  "loadout": {
+    "tier": "diamond",
+    "protection": 4,
+    "sharpness": 5,
+    "power": 5,
+    "unbreaking": 3,
+    "featherFalling": 4,
+    "infinity": true,
+    "food": 64,
+    "arrows": 64,
+    "goldenApples": 8,
+    "tnt": 16,
+    "cobblestone": 128,
+    "stoneBricks": 128,
+    "planks": 128
+  },
+  "safety": {
+    "maxCells": 250000,
+    "maxOperations": 1000000,
+    "maxInstances": 128,
+    "maxReferenceDepth": 8,
+    "maxRepeatCount": 64,
+    "maxChunks": 192,
+    "cellsPerTick": 128,
+    "allowDestructiveOverwrite": false
+  },
+  "placements": [],
+  "blueprints": [],
+  "actors": [],
+  "scenes": [],
+  "encounters": {
+    "mode": "siege"
+  }
+}

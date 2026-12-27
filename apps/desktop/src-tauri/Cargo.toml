@@ -1,0 +1,14 @@
+[package]
+name = "minecraft-world-builder"
+version = "1.0.3"
+description = "Optional native shell for the local World Builder"
+edition = "2021"
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+rfd = "0.15"
+base64 = "0.22"

@@ -1,0 +1,26 @@
+{
+  "name": "app-minecraft-world-builder",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first, bounded Minecraft Bedrock arena authoring with a shared visual editor and CLI.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node apps/cli/mwb.mjs ui --open",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "map": "node apps/cli/mwb.mjs export worlds/four-base-war/world.manifest.json --out artifacts/four-base-war.mcpack --overwrite",
+    "doctor": "node apps/cli/mwb.mjs doctor",
+    "mwb": "node apps/cli/mwb.mjs",
+    "map:siege": "node apps/cli/mwb.mjs export worlds/four-base-war-siege/world.manifest.json --out artifacts/four-base-war-siege.mcpack --overwrite",
+    "verify:siege": "node scripts/verify-siege.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "license": "MIT"
+}
