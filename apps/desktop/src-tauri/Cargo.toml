@@ -10,5 +10,5 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = [] }
-rfd = "0.15"
+rfd = "0.17.2"
 base64 = "0.22"
