@@ -1,25 +1,34 @@
 # World Builder
 
-Design arena layouts offline and describe builds through manifests.
+**Fun project · Creative sandbox** · Source under review
 
-## Source overview
+Design arena layouts offline and export a Bedrock behavior pack from a build manifest.
 
-The workspace includes `apps/`, `packages/`, `web/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-See `package.json` for dependencies and toolchain settings.
+## Try a small example
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+Start with [`examples/four-base-war-1.0.2.world.manifest.json`](examples/four-base-war-1.0.2.world.manifest.json).
 
-## Local data
+Check arena dimensions and spawn positions in the manifest. Preview the compiled layout before deployment. Back up the world and test the behavior pack on a disposable copy.
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+## Scope and data
 
+The build creates a Bedrock behavior pack. A saved world and in-game testing are separate. Use a disposable world for the first trial.
 
-## Source checks
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
 
-- Install dependencies with npm ci --ignore-scripts and run npm run build.
-- Check Rust with cargo check --locked --manifest-path apps/desktop/src-tauri/Cargo.toml after preparing any desktop resources. This does not produce an installer.
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and npm. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+npm ci --ignore-scripts
+npm run build
+```
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-MIT. See the root license file for the applicable terms. Third-party material retains its own terms.
+[MIT](LICENSE) applies to the original project material. Third-party components retain their own terms.
